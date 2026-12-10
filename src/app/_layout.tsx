@@ -1,4 +1,6 @@
-import { Stack } from "expo-router";
+// "show the tabs, and hide the top header."
+
+import { Stack } from 'expo-router';
 
 export default function RootLayout() {
   return (

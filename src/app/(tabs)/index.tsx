@@ -13,7 +13,7 @@ export default function Index() {
       {/* jsx, js w html-like syntax
             container = name of the style
             styles.container = field/property */}
-      <Link href="/about" style={styles.linkAbout}>
+      <Link href="/saved" style={styles.linkSaved}>
         {/* links to about "page"
             styles linkAbout. can be renamed to anything and rename styles.name */}
         Go to About screen
@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
   // method StyleSheet calls create, and is stored in styles
   container: {
     flex: 1,
-    backgroundColor: "#25292e",
+    backgroundColor: "#fbfbfb",
     alignItems: "center",
     justifyContent: "center",
   },
@@ -35,7 +35,7 @@ const styles = StyleSheet.create({
   text: {
     color: "#ffffff",
   },
-  linkAbout: {
+  linkSaved: {
     fontSize: 20,
     textDecorationLine: "underline",
     color: "#d7c4ff",
